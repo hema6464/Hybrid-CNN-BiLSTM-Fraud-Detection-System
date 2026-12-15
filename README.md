@@ -3,7 +3,7 @@
 📖 Overview
 This project presents a Hybrid CNN‑BiLSTM architecture enhanced with an Adaptive Sampling Module (ASM) to detect temporal fraud patterns in transaction data. The model combines CNN for local motif extraction, Bi‑LSTM for long‑range temporal dependencies, and adaptive sampling to handle class imbalance and concept drift.
 
-Dataset used is MLG-ULB Credit Card Fraud dataset (284,807 transactions, 0.172% fraud) - used as a proxy for UPI-style temporal transaction streams.
+Dataset: MLG-ULB Credit Card Fraud dataset from Kaggle (284,807 transactions, 0.172% fraud) - originally from Université Libre de Bruxelles, hosted on Kaggle. Used as a proxy for UPI-style temporal transaction streams.
 
 🎯 Objectives
 Detect fraudulent transactions in UPI-style payment systems.
@@ -33,7 +33,7 @@ Demonstrated resilience to concept drift in transaction streams.
 ⚙️ Implementation
 Frameworks: PyTorch (Primary), TensorFlow
 
-Hardware: GPU acceleration (CUDA)
+Hardware: Trained on standard laptop CPU (Google Colab CPU runtime used for experimentation). Model is lightweight and designed to run on CPU for inference, GPU optional for large-scale training.
 
 Hyperparameters:
 CNN filters: [64, 128]
